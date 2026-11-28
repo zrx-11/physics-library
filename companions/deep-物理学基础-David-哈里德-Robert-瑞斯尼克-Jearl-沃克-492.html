@@ -158,6 +158,8 @@ sup.cite:hover{filter:brightness(.95)}
   .layout{flex-direction:column}.main{padding:20px 18px 64px;max-width:none;width:100%}
   .page{overflow-wrap:anywhere}.table-wrap{overflow-x:auto;max-width:100%}.page table{display:table;width:max-content;min-width:100%;max-width:none}
   .page h1,.page h2,.page h3{line-height:1.35}}
+.orig-read{display:inline-flex;align-items:center;gap:5px;padding:7px 12px;border-radius:8px;background:var(--accent);color:#fff;font-size:13px;font-weight:600;text-decoration:none;margin-right:8px}
+.orig-read:hover{filter:brightness(1.08);text-decoration:none}
 </style>
 <style id="zs-visual-theme">
 /* 知枢 · 深色视觉层 · 只改样式，不改结构
@@ -703,7 +705,7 @@ body[data-theme="dark"] .page .card {
     <nav id="nav"></nav>
   </aside>
   <main class="main">
-    <div class="topbar"><button id="progress-export">⬇ 导出进度</button><button id="progress-import">⬆ 导入进度</button><button id="theme-btn">🌙 深色</button><input type="file" id="progress-file" accept="application/json" hidden></div>
+    <div class="topbar"><a class="orig-read" href="https://aka.doubaocdn.com/s/UrsGI9OahU" target="_blank" rel="noopener">📖 原文在线阅读</a><button id="progress-export">⬇ 导出进度</button><button id="progress-import">⬆ 导入进度</button><button id="theme-btn">🌙 深色</button><input type="file" id="progress-file" accept="application/json" hidden></div>
     <div id="view" class="page"></div>
   </main>
 </div>
